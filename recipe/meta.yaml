@@ -3,7 +3,7 @@
 
 package:
   name: r-fourpno
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fc783579169e554fa12c8bc353cd5be73c67ea98525e0f967403b63900111f28
 
 build:
-  number: 4
+  number: 5
 
   rpaths:
     - lib/R/lib/
